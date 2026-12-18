@@ -1,0 +1,1 @@
+# Maru-jastip-store-japan
